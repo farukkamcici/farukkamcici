@@ -1,7 +1,7 @@
 {
  "weather": {
-  "temp": 3,
-  "kind": "clouds"
+  "temp": 2,
+  "kind": "rain"
  },
  "stars": {
   "total": 166,
