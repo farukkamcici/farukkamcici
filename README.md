@@ -7,6 +7,6 @@ Most of my side projects start with data nobody had put on a map or a screen yet
   <img alt="My GitHub contributions by year, commits by hour of day with the share co-written with AI agents, stars by month, and a small crew of agents in the corner." src="./dist/stats-light.svg" width="100%" />
 </picture>
 
-**Things I made:** [mectrics](https://github.com/farukkamcici/mectrics), a small private system monitor for the Mac menu bar. [DoluMu](https://www.dolumu.app), how crowded your metro is right now. [Handlez](https://handlez.app), NBA numbers with a fantasy edge.
+**Things I made:** [mectrics](https://github.com/farukkamcici/mectrics), a small private system monitor for the Mac menu bar. [DoluMu](https://kamcici-studio.github.io/dolumu/), how crowded your metro is right now. [Handlez](https://handlez.app), NBA numbers with a fantasy edge.
 
 <sub>Say hi on [LinkedIn](https://linkedin.com/in/farukkamcici), at [farukkamcici.me](https://farukkamcici.me) or by [email](mailto:farukkamcici@gmail.com).</sub>
